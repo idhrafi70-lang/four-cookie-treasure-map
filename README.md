@@ -6,9 +6,9 @@
 
 A program that writes one funny line explaining why its owner is running late today to `/output/entry.txt`, for the make.fun bounty "One Line: The Funniest Reason You Are Running Late Today".
 
-The line (130 characters, one line):
+The line (147 characters, one line):
 
-> I'm 26 minutes late: my toddler hid 1 shoe in the fridge, the other in a toy oven, then charged me 4 cookies for the treasure map.
+> I'm 18 minutes late: my building's only elevator stopped on all 11 floors for a man moving 1 plant, and he watered it twice between floors 6 and 7.
 
 ## Run it
 
